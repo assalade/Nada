@@ -72,6 +72,10 @@ nav a.active {
 .social-icons a:hover {
     color: #111;
 }
+.social-icons svg {
+    width: 14px;
+    height: 14px;
+}
 
 /* Blog Homepage Styles - Clean & Minimal */
 .blog-main {
