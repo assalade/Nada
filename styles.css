@@ -77,6 +77,29 @@ nav a.active {
     height: 14px;
 }
 
+/* Header scroll effects */
+header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1px solid rgba(224, 224, 224, 0.8);
+    transition: background 0.3s ease, backdrop-filter 0.3s ease, border-bottom 0.3s ease;
+}
+
+header.scrolling {
+    background: rgba(255, 255, 255, 0.3); /* more transparent while scrolling */
+    backdrop-filter: blur(4px) saturate(120%);
+    -webkit-backdrop-filter: blur(4px) saturate(120%);
+    border-bottom: 1px solid rgba(224, 224, 224, 0.3);
+}
+
+header.stopped {
+    background: rgba(255, 255, 255, 0.8); /* back to frosted when stopped */
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1px solid rgba(224, 224, 224, 0.8);
+}
+
 /* Blog Homepage Styles - Clean & Minimal */
 .blog-main {
     max-width: 700px;
@@ -84,7 +107,7 @@ nav a.active {
     padding: 3rem 2rem;
 }
 
-/* Blog Post Styles - No Cards */
+/* Blog Post*/
 .blog-post {
     margin-bottom: 5rem;
 }
