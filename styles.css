@@ -387,23 +387,25 @@ nav a.active {
     position: fixed;
     bottom: 2rem;
     right: 2rem;
-    width: 45px;  /* smaller - was 50px */
-    height: 45px; /* smaller - was 50px */
-    background: rgba(0, 0, 0, 0.03); /* less frosted - was 0.05 */
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.4); /* white base instead of black */
+    border: 1px solid rgba(255, 255, 255, 0.5); /* subtle white border */
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    color: #999;
+    color: #666;
     transition: all 0.3s;
-    backdrop-filter: blur(5px); /* less blur - was 10px */
+    backdrop-filter: blur(10px) saturate(180%); /* iOS-style glass */
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
     z-index: 100;
 }
 
 .floating-links:hover {
-    background: rgba(0, 0, 0, 0.08); /* slightly more visible on hover */
-    color: #666;
+    background: rgba(255, 255, 255, 0.6);
+    color: #333;
     transform: scale(1.1);
 }
 
