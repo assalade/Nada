@@ -393,29 +393,28 @@ nav a.active {
     right: 2rem;
     width: 45px;
     height: 45px;
-    background: rgba(255, 255, 255, 0.5); /* more visible at rest - like image 2 */
-    border: 1px solid rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.1); /* very transparent */
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    color: #666;
+    color: #bbb; /* light gray icon */
     transition: all 0.3s ease;
-    backdrop-filter: blur(12px) saturate(180%);
-    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     z-index: 100;
 }
 
 .floating-links:hover {
-    background: rgba(255, 255, 255, 0.15); /* more subtle on hover - like image 1 */
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    color: #999;
+    background: rgba(255, 255, 255, 0.4); /* more visible but still see-through */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #666;
     transform: scale(1.08);
-    backdrop-filter: blur(8px) saturate(150%);
-    -webkit-backdrop-filter: blur(8px) saturate(150%);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
-
 /* Links Page - Dark Theme */
 .links-page {
     background: linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 100%);
